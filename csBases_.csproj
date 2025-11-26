@@ -7,4 +7,14 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <!-- <ItemGroup Label="SimplifyingConsole">
+     <Using include="System.Console" Static="true"  />
+  </ItemGroup> -->
+
+    <ItemGroup Label="SimplifyingConsole">
+      <Using Include="System.Console" Static="true" />
+  </ItemGroup>
+
+  
+
 </Project>
